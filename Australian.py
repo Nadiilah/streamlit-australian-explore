@@ -1,7 +1,6 @@
 """
 Detektif Iklim Australia
 Eksplorasi interaktif suhu maksimum rata-rata tahunan 112 stasiun cuaca Australia (1975-2019).
-Jalankan:  streamlit run app.py
 """
 from pathlib import Path
 
